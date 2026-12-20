@@ -1,0 +1,17 @@
+SUGGESTED TESTING
+=================
+
+1. Start the program and display blood stock.
+2. Register a sample donor with a unique ID and valid blood group.
+3. Display all donors.
+4. Search by donor ID.
+5. Search by blood group.
+6. Record a sample donation for the registered donor.
+7. Display stock and confirm the simulated stock update.
+8. Check availability for a quantity greater than stock.
+9. Submit an emergency request for a quantity that is available.
+10. Submit another request for a quantity greater than stock.
+11. View donation history and request history.
+12. Exit and restart the program. Confirm that records remain saved.
+
+Use fictional sample data only. Do not enter real personal or medical data.

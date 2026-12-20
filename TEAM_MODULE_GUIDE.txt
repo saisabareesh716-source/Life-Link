@@ -1,0 +1,14 @@
+MODULE ORGANISATION FOR PROJECT EXPLANATION
+===========================================
+
+Module 1 - Donor Registration: donor.c
+Module 2 - Donor Search: search.c
+Module 3 - Blood Stock: stock.c
+Module 4 - Donation Management: donation.c
+Module 5 - Emergency Requests: request.c
+Integration and menu: main.c
+
+Development note:
+The source files are separated into logical modules. The person who
+actually wrote, tested, reviewed or documented each part should be
+identified accurately in the project presentation and report.

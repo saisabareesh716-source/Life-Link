@@ -1,0 +1,36 @@
+MAIN PROGRAM FLOW
+=================
+START
+  |
+Initialize stock file if it does not exist
+  |
+Display main menu
+  |
+Read user's choice
+  |
+Call the selected module function
+  |
+Return to main menu
+  |
+Is choice 0 (Exit)?
+  | No
+  +--------------------> Display menu again
+  |
+ Yes
+  |
+END
+
+MODULE FLOW
+===========
+Donor Registration:
+Read donor details -> Validate input -> Check duplicate ID
+-> Append donor record to donors.txt -> Show result
+
+Donation:
+Read donor ID -> Verify donor -> Read demo donation details
+-> Save donation -> Update simulated stock -> Show result
+
+Emergency Request:
+Read request details -> Check simulated stock
+-> If enough, reduce stock and mark FULFILLED
+-> Otherwise, save as PENDING and show low-stock alert
